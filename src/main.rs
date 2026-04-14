@@ -79,7 +79,7 @@ async fn subscribe_once(endpoint: &str, program_id: &str) -> anyhow::Result<()> 
 
     let request = SubscribeRequest {
         accounts: accounts_filter,
-        commitment: Some(CommitmentLevel::Confirmed as i32),
+        commitment: Some(CommitmentLevel::Processed as i32),
         ..Default::default()
     };
 
